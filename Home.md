@@ -4,8 +4,12 @@ develop environment
 1. Ubuntu 20.04
 2. Qt 6.2.2 + qmake
 
+<b>22/01/27</b><br>
+DBus test using Qt<br>
+![22-01-27](https://user-images.githubusercontent.com/22461367/151188581-891649d5-3ef9-4f1f-b160-2375bcd312ce.PNG)
+
 <b>22/01/22</b><br>
-FLUX with QML<br/><br>
+FLUX with QML<br>
 ![22-01-22](https://user-images.githubusercontent.com/22461367/150619682-db2331be-92c8-4bfe-a48c-d45f0da7bb05.PNG)
 
 <b>22/01/11</b><br>
