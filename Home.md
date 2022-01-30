@@ -9,7 +9,7 @@ setup Qt 6.2.3 on OSX
 <br><br>
 <b>22/01/29</b><br>
 setup WSL + ubuntu 20.04 + Qt 6.2.3 + Xming environment
-![22-01-29](https://user-images.githubusercontent.com/22461367/151665676-880d107d-61d4-4c47-aa6c-857759002040.PNG)
+![](https://user-images.githubusercontent.com/22461367/151665676-880d107d-61d4-4c47-aa6c-857759002040.PNG)
 <br><br>
 <b>22/01/27</b><br>
 DBus test using Qt<br>
