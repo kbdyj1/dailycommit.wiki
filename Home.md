@@ -3,7 +3,10 @@ Welcome to the dailycommit wiki!
 develop environment
 1. Ubuntu 20.04
 2. Qt 6.2.2 + qmake
-
+<br>
+<b>22/01/29</b><br>
+setup Qt 6.2.3 on OSX
+<br><br>
 <b>22/01/29</b><br>
 setup WSL + ubuntu 20.04 + Qt 6.2.3 + Xming environment
 ![22-01-29](https://user-images.githubusercontent.com/22461367/151665676-880d107d-61d4-4c47-aa6c-857759002040.PNG)
