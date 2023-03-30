@@ -4,6 +4,8 @@ develop environment
 1. Ubuntu 20.04
 2. Qt 6.2.2 + qmake
 <br>
+<b>23/03/30</b><br>
+multimedia test(Divx, DTS, Dolby AC3, ...)
 <b>22/01/29</b><br>
 setup Qt 6.2.3 on OSX
 <br><br>
